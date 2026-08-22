@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none">
+  <defs>
+    <linearGradient id="oss-grad" x1="0" y1="0" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="1" stop-color="#7B61FF"/>
+    </linearGradient>
+    <radialGradient id="oss-glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0" stop-color="#5B8CFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="300" height="300" rx="46" fill="#0a0a0d"/>
+  <rect width="300" height="300" rx="46" fill="url(#oss-glow)"/>
+  <rect x="1" y="1" width="298" height="298" rx="45" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- code brackets -->
+  <path d="M112 96 L66 150 L112 204" stroke="url(#oss-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M188 96 L234 150 L188 204" stroke="url(#oss-grad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- small git-branch dot accent -->
+  <circle cx="150" cy="150" r="7" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,83 @@
+.btn {
+  --mx: 0px;
+  --my: 0px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.05rem 2.1rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  overflow: hidden;
+  isolation: isolate;
+  transform: translate(var(--mx), var(--my));
+  transition: transform 0.25s var(--ease-out), box-shadow 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+  white-space: nowrap;
+}
+
+.content {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  position: relative;
+  z-index: 1;
+}
+
+.icon {
+  font-size: 1.05em;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.btn:hover .icon {
+  transform: translate(3px, -3px);
+}
+
+.primary {
+  background: var(--color-accent-gradient);
+  color: var(--color-white);
+  box-shadow: 0 8px 24px rgba(91, 140, 255, 0.28);
+}
+
+.primary:hover {
+  box-shadow: 0 12px 36px rgba(91, 140, 255, 0.45);
+}
+
+.secondary {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass-strong);
+  color: var(--text-primary);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.secondary:hover {
+  background: var(--bg-glass-strong);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text-primary);
+  padding: 0.6rem 1rem;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  width: 12px;
+  height: 12px;
+  transform: translate(-50%, -50%) scale(0);
+  pointer-events: none;
+  animation: rippleAnim 0.65s var(--ease-out) forwards;
+}
+
+@keyframes rippleAnim {
+  to {
+    transform: translate(-50%, -50%) scale(24);
+    opacity: 0;
+  }
+}
